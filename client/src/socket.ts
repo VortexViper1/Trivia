@@ -12,11 +12,16 @@ type GameSocket = Socket<ServerToClientEvents, ClientToServerEvents>;
 const RECONNECTION_ATTEMPTS = 12;
 
 // Same-origin: Vite proxies /socket.io to the game server in dev.
-export const socket: GameSocket = io({
-  autoConnect: true,
-  transports: ["websocket", "polling"],
-  reconnectionAttempts: RECONNECTION_ATTEMPTS,
-});
+
+export const socket: GameSocket = io(
+  import.meta.env.VITE_SERVER_URL,
+  {
+    autoConnect: true,
+    transports: ["websocket", "polling"],
+    reconnectionAttempts: RECONNECTION_ATTEMPTS,
+  }
+);
+
 
 type ClientErrorCode =
   | ApiErrorCode
