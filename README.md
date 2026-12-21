@@ -265,3 +265,5 @@ arayüzünü tutar.
 MIT © 𝓐.𝓒.𝓑. Ayrıntılar [LICENSE](LICENSE) dosyasında.
 
 [⬆ Başa Dön](#top)
+#   T r i v i a  
+ 
